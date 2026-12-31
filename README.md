@@ -88,6 +88,7 @@ function match(scope: Rule, alias: string, real: string, wanted: string): Rule |
 
 - With one package and an existing lockfile, npm 8.5.5 ignores a new override and npm 8.6.0 and later apply it with a plain `npm install`.
 - In a workspaces repo, deleting only `package-lock.json` or only `node_modules`, `npm install --force` and `npm dedupe` all leave the old version. `npm update <package>`, or deleting both, applies the override. So does a plain install when the root depends on the same parent.
+- On npm 11.21.3 and 12.2.3, `npm update <package>` fixes all three cases that `npm ls` reports.
 - npm 11.21.3 and 12.2.3 drop an override when two scopes name the same package, on a clean install; npm 10.9.11 applies it.
 - Ten ignored overrides fail the check, and eight working ones pass it: plain, a range, scoped, scoped to a version, two scopes merged into one, a `$` reference, an alias key, and a workspace after a clean install.
 - Overriding a direct dependency with a different spec fails the install with `EOVERRIDE`.
