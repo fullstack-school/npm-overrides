@@ -79,4 +79,14 @@ describe('workspaces, the same override in the root', { concurrency: 4 }, () => 
         assert.equal(p.installed('child'), want);
         p.done();
       });
+  test('npm 12.2.3: a plain install applies it when the root depends on parent too', async () => {
+    const both = (files: Files): Files => ({
+      ...files,
+      'package.json': { ...files['package.json'], dependencies: { parent: '1.0.0' } },
+    });
+    const p = await started('12.2.3', both(workspace.before));
+    await p.write(both(workspace.after)).npm('install');
+    assert.equal(p.installed('child'), '2.0.0');
+    p.done();
+  });
 });

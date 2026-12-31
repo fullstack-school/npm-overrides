@@ -30,6 +30,11 @@ describe('overrides that work pass the check', { concurrency: 4 }, () => {
       app({ dependencies: parent, overrides: { 'parent@1.0.0': { child: '2.0.0' } } }),
     ],
     [
+      'two scopes merged into one rule',
+      app({ dependencies: parent, overrides: { mid: { child: '1.0.0' } } }),
+      CASES.find((c) => c.id === 'two-scopes')?.packages,
+    ],
+    [
       'a $reference to a direct dependency',
       app({ dependencies: { ...parent, child: '2.0.0' }, overrides: { child: '$child' } }),
     ],
