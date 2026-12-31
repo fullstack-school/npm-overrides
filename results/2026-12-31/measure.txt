@@ -1,0 +1,12 @@
+npm 12.2.3, 150 packages in the lockfile
+qs ^6.16.1   npm install            0 changed, 0 added, 0 removed      qs 6.13.0 + 6.16.0   ls exit 1, 21 tests pass
+qs ^6.16.1   npm update qs          1 changed, 0 added, 1 removed      qs 6.17.2            ls exit 0, 21 tests pass
+qs 6.14.1    npm update qs          1 changed, 0 added, 0 removed      qs 6.14.1 + 6.16.0   ls exit 1, 21 tests pass
+qs ^6.16.1   npm update             41 changed, 1 added, 6 removed     qs 6.17.2            ls exit 0, 21 tests pass
+qs ^6.16.1   delete both, install   41 changed, 1 added, 6 removed     qs 6.17.2            ls exit 0, 21 tests pass
+npm 11.21.3, 150 packages in the lockfile
+qs ^6.16.1   npm install            0 changed, 0 added, 0 removed      qs 6.13.0 + 6.16.0   ls exit 1, 21 tests pass
+qs ^6.16.1   npm update qs          1 changed, 0 added, 1 removed      qs 6.17.2            ls exit 0, 21 tests pass
+qs 6.14.1    npm update qs          1 changed, 0 added, 0 removed      qs 6.14.1 + 6.16.0   ls exit 1, 21 tests pass
+qs ^6.16.1   npm update             41 changed, 1 added, 6 removed     qs 6.17.2            ls exit 0, 21 tests pass
+qs ^6.16.1   delete both, install   41 changed, 1 added, 6 removed     qs 6.17.2            ls exit 0, 21 tests pass

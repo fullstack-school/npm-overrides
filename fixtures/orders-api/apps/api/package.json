@@ -1,0 +1,20 @@
+{
+  "name": "@orders/api",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.ts"
+  },
+  "dependencies": {
+    "@orders/pricing": "0.0.0",
+    "express": "4.21.0",
+    "pino": "^10.3.1",
+    "zod": "^4.6.5"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.25",
+    "@types/supertest": "^7.2.1",
+    "supertest": "^7.3.0"
+  }
+}

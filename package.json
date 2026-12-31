@@ -1,0 +1,35 @@
+{
+  "name": "npm-overrides",
+  "private": true,
+  "type": "module",
+  "description": "npm overrides that npm applies, skips or ignores, one case each against a local registry, plus a CI check for the ones that did not take",
+  "license": "MIT",
+  "engines": {
+    "node": ">=24.7"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.ts",
+    "typecheck": "tsc --noEmit",
+    "lint": "biome check",
+    "format": "biome check --write",
+    "check": "npm run typecheck && npm run lint && npm test",
+    "check-overrides": "node src/check-overrides.ts",
+    "cases": "node src/cases-table.ts",
+    "measure": "node src/measure.ts",
+    "demo": "node src/demo.ts"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.6.10",
+    "@types/node": "24.19.4",
+    "typescript": "7.0.2",
+    "@types/semver": "7.7.1",
+    "npm8_5": "npm:npm@8.5.5",
+    "npm8_6": "npm:npm@8.6.0",
+    "npm10": "npm:npm@10.9.11",
+    "npm11": "npm:npm@11.21.3",
+    "npm12": "npm:npm@12.2.3"
+  },
+  "dependencies": {
+    "semver": "7.8.5"
+  }
+}

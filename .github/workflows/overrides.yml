@@ -1,0 +1,26 @@
+# Fails a pull request whose lockfile doesn't do what package.json's overrides say.
+# npm ci passes on some of those lockfiles, so it runs first and the check runs after it.
+name: overrides
+on:
+  pull_request:
+    paths: ['**/package.json', '**/package-lock.json']
+permissions:
+  contents: read
+jobs:
+  # #region workflow
+  overrides:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: .nvmrc
+      - run: npm ci
+      - name: npm ci in the API
+        run: npm ci
+        working-directory: fixtures/orders-api
+      - name: Every override is in the lockfile
+        run: node src/check-overrides.ts fixtures/orders-api
+  # #endregion workflow

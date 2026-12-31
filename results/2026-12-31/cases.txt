@@ -1,0 +1,33 @@
+npm 10.9.11                                          installed  install  ls  ci  check
+Reached through a workspace, lockfile exists         1.1.0      0        1   0   1
+New dependency of a workspace (npm #10512)           1.1.0      0        0   0   1
+Scoped rule, clean install (npm #10513)              2.1.0      0        1   1   1
+Two scopes on one package, clean install             1.0.0      0        0   0   0
+Dependency declared through an npm: alias            1.1.0      0        0   0   1
+Dependency bundled in its parent                     1.1.0      0        0   0   1
+Override in the workspace's package.json             1.1.0      0        0   0   1
+Key's version range matches nothing                  1.1.0      0        0   0   1
+Typo in the package name                             1.1.0      0        0   0   1
+Yarn's resolutions field                             1.1.0      0        0   0   1
+npm 11.21.3                                          installed  install  ls  ci  check
+Reached through a workspace, lockfile exists         1.1.0      0        1   0   1
+New dependency of a workspace (npm #10512)           1.1.0      0        1   1   1
+Scoped rule, clean install (npm #10513)              2.1.0      0        1   1   1
+Two scopes on one package, clean install             1.1.0      0        0   0   1
+Dependency declared through an npm: alias            1.1.0      0        0   0   1
+Dependency bundled in its parent                     1.1.0      0        0   0   1
+Override in the workspace's package.json             1.1.0      0        0   0   1
+Key's version range matches nothing                  1.1.0      0        0   0   1
+Typo in the package name                             1.1.0      0        0   0   1
+Yarn's resolutions field                             1.1.0      0        0   0   1
+npm 12.2.3                                           installed  install  ls  ci  check
+Reached through a workspace, lockfile exists         1.1.0      0        1   0   1
+New dependency of a workspace (npm #10512)           1.1.0      0        1   1   1
+Scoped rule, clean install (npm #10513)              2.1.0      0        1   1   1
+Two scopes on one package, clean install             1.1.0      0        0   0   1
+Dependency declared through an npm: alias            1.1.0      0        0   0   1
+Dependency bundled in its parent                     1.1.0      0        0   0   1
+Override in the workspace's package.json             1.1.0      0        0   0   1
+Key's version range matches nothing                  1.1.0      0        0   0   1
+Typo in the package name                             1.1.0      0        0   0   1
+Yarn's resolutions field                             1.1.0      0        0   0   1

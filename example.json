@@ -1,0 +1,14 @@
+{
+  "name": "npm-overrides",
+  "title": "npm overrides not working: try npm update, keep the lockfile",
+  "article": "https://fullstack.school/npm-overrides/",
+  "measured": {
+    "on": "31 Dec 2026 · npm 10.9.11, 11.21.3 and 12.2.3 against a local registry, and an agent-built API on registry.npmjs.org · AMD EPYC 7B13 (8 vCPU), Debian 13, Node 24.23.0",
+    "items": [
+      { "value": "3 of 10", "label": "ignored overrides that npm ls reports on npm 12.2.3; npm ci stops on 2, and npm install exits 0 on all ten" },
+      { "value": "1 vs 41", "label": "packages that change version in a 150-package lockfile: npm update qs against deleting the lockfile and node_modules" },
+      { "value": "0 of 6", "label": "Claude Code runs that deleted the lockfile to patch qs; all six ran npm update qs" }
+    ]
+  },
+  "tryInXano": false
+}
