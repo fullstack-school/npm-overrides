@@ -19,9 +19,9 @@
     "demo": "node src/demo.ts"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.6.10",
-    "@types/node": "24.19.4",
-    "typescript": "7.0.2",
+    "@biomejs/biome": "2.6.12",
+    "@types/node": "24.19.5",
+    "typescript": "7.1.2",
     "@types/semver": "7.7.1",
     "npm8_5": "npm:npm@8.5.5",
     "npm8_6": "npm:npm@8.6.0",
