@@ -22,7 +22,7 @@
     "@biomejs/biome": "2.6.10",
     "@types/node": "24.19.4",
     "typescript": "7.0.2",
-    "@types/semver": "7.7.1",
+    "@types/semver": "7.8.0",
     "npm8_5": "npm:npm@8.5.5",
     "npm8_6": "npm:npm@8.6.0",
     "npm10": "npm:npm@10.9.11",
@@ -30,6 +30,6 @@
     "npm12": "npm:npm@12.2.3"
   },
   "dependencies": {
-    "semver": "7.8.5"
+    "semver": "7.8.6"
   }
 }
